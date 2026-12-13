@@ -13,6 +13,14 @@ $$('img[data-fallback]').forEach(function(img){
   if(img.complete&&img.naturalWidth===0&&img.getAttribute('src'))fail();
 });
 
+/* CV buttons: shown only once assets/Michael-Patsalides-CV.pdf exists */
+var cvs=$$('[data-cv]');
+if(cvs.length&&window.fetch&&location.protocol.indexOf('http')===0){
+  fetch(cvs[0].getAttribute('href'),{method:'HEAD'}).then(function(r){
+    if(r.ok)cvs.forEach(function(a){a.hidden=false});
+  }).catch(function(){});
+}
+
 /* theme */
 var tbtn=$('#theme');
 function setTheme(t,save){

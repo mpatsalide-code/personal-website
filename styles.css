@@ -45,6 +45,7 @@ h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.08;font-weight:800;letter-sp
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .btns--c{justify-content:center}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .2s,box-shadow .2s,background .2s}
+.btn[hidden]{display:none}
 .btn:hover{transform:translateY(-3px)}
 .btn--gold{background:var(--gold);color:#111b33}.btn--gold:hover{box-shadow:var(--glow)}
 .btn--ghost{border-color:rgba(255,255,255,.5);color:#fff}.btn--ghost:hover{background:rgba(255,255,255,.14)}
