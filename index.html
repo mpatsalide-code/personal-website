@@ -90,7 +90,8 @@ document.documentElement.setAttribute('data-theme',t);})();
 <!-- 1 HERO -->
 <section id="home" class="hero">
   <div class="hero__bg" aria-hidden="true">
-    <img data-fallback src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=70" alt="" fetchpriority="high">
+    <!-- Put your Nicosia photo at assets/hero.jpg (landscape, ~1800px wide). Until then the stock photo below is used. -->
+    <img src="assets/hero.jpg" alt="" fetchpriority="high" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=70'}else{this.style.display='none'}">
   </div>
   <div class="wrap hero__in">
     <div class="hero__text reveal">
@@ -212,8 +213,8 @@ document.documentElement.setAttribute('data-theme',t);})();
         </div></div>
       </div>
       <div class="tl__item tl__item--future reveal">
-        <button class="tl__btn" type="button" aria-expanded="false" aria-controls="t5"><span class="tl__dot"><svg class="ic"><use href="#i-briefcase"/></svg></span><span class="tl__h"><small>Upcoming · July 2027</small><b>KPMG Insight Programme – Nicosia, July 2027</b></span><span class="tl__chev" aria-hidden="true"></span></button>
-        <div class="tl__body" id="t5" role="region" hidden><div><p>Planned: the KPMG Insight Programme in Nicosia in July 2027.</p></div></div>
+        <button class="tl__btn" type="button" aria-expanded="false" aria-controls="t5"><span class="tl__dot"><svg class="ic"><use href="#i-briefcase"/></svg></span><span class="tl__h"><small>Upcoming · Planned application</small><b>KPMG Insight Programme – Nicosia, July 2027</b></span><span class="tl__chev" aria-hidden="true"></span></button>
+        <div class="tl__body" id="t5" role="region" hidden><div><p>I plan to apply for the KPMG Insight Programme in Nicosia, taking place in July 2027.</p></div></div>
       </div>
       <div class="tl__item tl__item--future reveal">
         <button class="tl__btn" type="button" aria-expanded="false" aria-controls="t6"><span class="tl__dot"><svg class="ic"><use href="#i-medal"/></svg></span><span class="tl__h"><small>Upcoming</small><b>ACA qualification</b></span><span class="tl__chev" aria-hidden="true"></span></button>
