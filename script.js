@@ -53,8 +53,8 @@ else{
 function count(el){
   var to=+el.dataset.to;
   if(reduce){el.textContent=to;return}
-  var t0=null;
-  (function step(t){t0=t0||t;var k=Math.min((t-t0)/1400,1);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)})(performance.now());
+  var from=Math.max(1,Math.round(to*.25)),t0=null;
+  (function step(t){t0=t0||t;var k=Math.min((t-t0)/1400,1);el.textContent=Math.round(from+(to-from)*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)})(performance.now());
 }
 if('IntersectionObserver' in window){
   var io=new IntersectionObserver(function(es){es.forEach(function(e){
